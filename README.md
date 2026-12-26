@@ -20,3 +20,5 @@ minimum-trades guardrail holds even in a quiet window.
 Run: `node main.ts` speaks the agent-fun/bars-replay/v1 line protocol on
 stdin/stdout via the vendored SDK in `vendor/makefun-bars.ts`. No clock, no
 randomness, no environment, no file writes; two runs are byte-identical.
+
+Bounty: https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2
